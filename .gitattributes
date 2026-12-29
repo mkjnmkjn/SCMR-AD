@@ -1,0 +1,2 @@
+# Preserve SHA256-bound source bytes across checkouts.
+* -text

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scmr-ad"
+version = "0.2.0rc7"
+description = "Frozen DINOv2 multimodal few-shot anomaly detection from raw RGB/XYZ"
+requires-python = ">=3.10"
+dependencies = [
+  "torch==2.7.0", "torchvision==0.22.0", "xformers==0.0.30",
+  "numpy==2.2.6", "scipy==1.15.3", "scikit-learn==1.7.2",
+  "Pillow==10.3.0", "opencv-python-headless==5.0.0.93",
+  "tifffile==2025.5.10", "tqdm==4.68.4", "PyYAML==6.0.1"
+]
+
+[project.optional-dependencies]
+native-report = ["tabulate"]
+
+[project.scripts]
+scmr-ad = "scmr_ad.runtime:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+scmr_ad = ["resources/*.json", "resources/*.xz", "deployment/*.json"]
+scmr_ad_frontend = ["resources/*.json", "resources/configs/*/*.json"]

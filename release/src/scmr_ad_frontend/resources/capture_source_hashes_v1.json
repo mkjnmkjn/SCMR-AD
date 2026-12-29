@@ -1,0 +1,21 @@
+{
+  "description": "Historical source hashes retained as provenance data. No historical Python source is loaded or checked at runtime.",
+  "kind": "FROZEN_HISTORICAL_REFERENCE",
+  "schema": "SCMR_AD_CAPTURE_REFERENCE_HASHES_V1",
+  "source_hashes": {
+    "paper_experiments/g521_full_attribution_v1/pipeline_variant.py": "8e195f49af89960b8b5405772e9a16b9ce6736232219ce88e1e2df94f0d4b06c",
+    "paper_experiments/g521_layer_screen_v1/hooks.py": "5059e320123180ea0cb04b1c429fc40fa0e04fa4f1ec430b048db63a74a3e3e4",
+    "paper_experiments/g521_paired_memory_v2/bundle_v21.py": "52b33aa858710f1c1b642c290daf9a7685a07b961adfbbc3bcff9f6d8cb33cfc",
+    "paper_experiments/g521_paired_memory_v2/capture.py": "fc3fb59b32009d058be866a06a4cd645d51b7f468e0018a1b89a9addf8d5123a",
+    "paper_experiments/g521_paired_memory_v2/fewshot_v2.py": "5459ae14efba1008388eff598fa527dce29da721293cec70bd8f9b961347528b",
+    "paper_experiments/g521_samfree_b4_v1/nosam.py": "f5bfbc1d93bbfb8dad339802f7a3bd15bdf8cc3cb42e4c3b5e895353c42a1d69",
+    "v166g1/models/plane_geometry.py": "9e688f4a162a807a2022e54b222f6b691728a7a017bd1f58c20279dd1dc8b0ec",
+    "v166g35a/rotation.py": "eb1faaa8ff792b08c61e869baee119f4aaccfeb8e8f66ce05954bb1e08210052",
+    "v166g44front/entries.py": "f9fa11312e300665997929cf24ad3f9947b908d9e82c3c9e4768ea343acf2dda",
+    "v166g44front/features.py": "1cc5dc4a98697909cd262b5063cda847871df3a1695afe94df473374450dda2e",
+    "v166g44front/preprocess.py": "f789fa79e123f4ebc013f36d23a7187e0a4842974b052df8af8df6fed84b0c96",
+    "v166g52/config.py": "b1c5ac07db3a84208abbc1e9e42ae1146cbdee06454e39cb33b3c665f6385d8a",
+    "v166g52/data.py": "51a734eba864f1a5bf6d586e35a71bb5092c5976b498cd0afbf7f22a9292d9b2",
+    "v166g52/memory.py": "6d85916aab314b13c24e0d5cb4bbbfb9f1e05f0357e3f2f58009ae72282e8d4b"
+  }
+}

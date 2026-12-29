@@ -1,0 +1,32 @@
+{
+  "schema": "SCMR_EYECANDIES_CATEGORY_DEFAULTS_V1",
+  "dataset": "eyecandies",
+  "config_policy": "shared_numeric_policy_for_unseen_categories_no_test_tuning",
+  "seed": 42,
+  "part_count": 4,
+  "max_parts": 4,
+  "part_spatial_weight": 0.4,
+  "min_area_ratio": 0.002,
+  "min_part_area_ratio": 0.003,
+  "part_keep_largest_component": false,
+  "depth_part_scheme": "cluster",
+  "geometry": {
+    "plane_distance_threshold": 0.005,
+    "border_ratio": 0.06,
+    "trim_sigma": 3.5,
+    "fit_iterations": 3,
+    "max_plane_points": 40000,
+    "morphology_kernel": 3,
+    "close_iterations": 2,
+    "open_iterations": 1,
+    "min_component_ratio": 0.002,
+    "min_valid_ratio": 0.25,
+    "min_plane_inlier_ratio": 0.5,
+    "min_foreground_ratio": 0.005,
+    "max_foreground_ratio": 0.85,
+    "min_largest_component_fraction": 0.7,
+    "patch_min_valid_ratio": 0.2,
+    "patch_min_foreground_ratio": 0.05,
+    "representation_seed": 42
+  }
+}

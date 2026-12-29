@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript below when using SCMR-AD and record the software version used."
+title: "SCMR-AD"
+type: software
+authors:
+  - family-names: "Yang"
+    given-names: "Xiao"
+version: "0.2.0rc7"
+repository-code: "https://github.com/mkjnmkjn/SCMR-AD"
+license-url: "https://github.com/mkjnmkjn/SCMR-AD/blob/main/LICENSE"
+preferred-citation:
+  type: unpublished
+  title: "SCMR-AD: Spatially Aware Memory Retrieval for Few-Shot Multimodal Industrial Anomaly Detection"
+  authors:
+    - family-names: "Yang"
+      given-names: "Xiao"
+    - family-names: "Xu"
+      given-names: "Guanhua"
+    - family-names: "Qin"
+      given-names: "Linhui"
+    - family-names: "Wu"
+      given-names: "Jinxing"
+    - family-names: "Liu"
+      given-names: "Wei"
+    - family-names: "Wei"
+      given-names: "Jianan"
+  year: 2026
+  notes: "Unpublished manuscript."

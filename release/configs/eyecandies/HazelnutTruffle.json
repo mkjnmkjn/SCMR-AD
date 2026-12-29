@@ -1,0 +1,33 @@
+{
+  "category": "HazelnutTruffle",
+  "config_policy": "shared_numeric_policy_for_unseen_categories_no_test_tuning",
+  "depth_part_scheme": "cluster",
+  "display_name": "Hazelnut Truffle",
+  "geometry": {
+    "border_ratio": 0.06,
+    "close_iterations": 2,
+    "fit_iterations": 3,
+    "max_foreground_ratio": 0.85,
+    "max_plane_points": 40000,
+    "min_component_ratio": 0.002,
+    "min_foreground_ratio": 0.005,
+    "min_largest_component_fraction": 0.7,
+    "min_plane_inlier_ratio": 0.5,
+    "min_valid_ratio": 0.25,
+    "morphology_kernel": 3,
+    "open_iterations": 1,
+    "patch_min_foreground_ratio": 0.05,
+    "patch_min_valid_ratio": 0.2,
+    "plane_distance_threshold": 0.005,
+    "representation_seed": 42,
+    "trim_sigma": 3.5
+  },
+  "max_parts": 4,
+  "min_area_ratio": 0.002,
+  "min_part_area_ratio": 0.003,
+  "part_count": 4,
+  "part_keep_largest_component": false,
+  "part_spatial_weight": 0.4,
+  "rgb_view": 4,
+  "schema": "SCMR_EYECANDIES_CATEGORY_CONFIG_V1"
+}

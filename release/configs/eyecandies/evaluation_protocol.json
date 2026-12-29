@@ -1,0 +1,64 @@
+{
+  "schema": "SCMR_EYECANDIES_PUBLIC_CFM99_V1",
+  "dataset": "eyecandies",
+  "split": "test_public",
+  "categories": [
+    "CandyCane",
+    "ChocolateCookie",
+    "ChocolatePraline",
+    "Confetto",
+    "GummyBear",
+    "HazelnutTruffle",
+    "LicoriceSandwich",
+    "Lollipop",
+    "Marshmallow",
+    "PeppermintCandy"
+  ],
+  "images_per_category": 50,
+  "image_ground_truth": {
+    "source": "metadata.yaml",
+    "field": "anomalous",
+    "normal": 0,
+    "anomalous": 1
+  },
+  "pixel_ground_truth": {
+    "source": "mask.png",
+    "foreground_rule": "raw_mask > 0",
+    "native_resolution": [512, 512],
+    "subtype_masks_used_for_primary_metrics": false
+  },
+  "prediction": {
+    "target_resolution": [512, 512],
+    "interpolation": "bilinear",
+    "align_corners": false,
+    "ground_truth_resized": false
+  },
+  "image_auroc": {
+    "implementation": "sklearn.metrics.roc_auc_score",
+    "threshold_sampling": "exact_rank_based",
+    "tie_handling": "half_credit"
+  },
+  "pixel_auroc": {
+    "implementation": "sklearn.metrics.roc_auc_score",
+    "aggregation": "global_all_pixels_per_category",
+    "threshold_sampling": "exact_rank_based",
+    "tie_handling": "half_credit"
+  },
+  "aupro": {
+    "implementation": "SCMR_CFM99",
+    "num_thresholds": 99,
+    "curve_points_including_endpoint": 100,
+    "connected_components": "8-connected",
+    "region_aggregation": "equal_weight",
+    "normal_pixel_pool": "all_normal_pixels_across_test_images",
+    "fpr_limits": [0.30, 0.10, 0.05, 0.01],
+    "boundary_interpolation": "linear",
+    "integration": "trapezoidal",
+    "normalization": "area_divided_by_fpr_limit_times_100"
+  },
+  "summary": {
+    "category_average": "unweighted_macro_mean",
+    "overall_pixel_auc": "not_substituted_for_category_macro"
+  },
+  "seed": 42
+}

@@ -1,0 +1,129 @@
+{
+  "schema": "SCMR_AD_PHASEA07D_COMPLETE_CORE_SOURCE_V1",
+  "source_root": "SCMR-AD/release/src",
+  "file_count": 24,
+  "files": [
+    {
+      "path": "mmvad/__init__.py",
+      "bytes": 88,
+      "sha256": "98932b6d996923613243df129e37957c2d10c74afba33e04e348878b0f822707"
+    },
+    {
+      "path": "mmvad/contracts/__init__.py",
+      "bytes": 178,
+      "sha256": "bf6678e053d35bec2093d5eccaef080d017eeeeaaf33299f51b0e599c9b3ee74"
+    },
+    {
+      "path": "mmvad/contracts/case.py",
+      "bytes": 490,
+      "sha256": "ecec73d7d7a1b82437a126be3eb2d4a3bcbb6e1dcd1d0b5c025cbdc86b6326aa"
+    },
+    {
+      "path": "mmvad/contracts/feature.py",
+      "bytes": 1194,
+      "sha256": "b4ffb2276e1998b7b4cfb783272927a7a980462016694768532aff1e53f7c986"
+    },
+    {
+      "path": "mmvad/contracts/prediction.py",
+      "bytes": 1667,
+      "sha256": "8a10076ad4a5524d0c588a0b000b3346f82548fab95bc4b2d9e9aba0c878a05c"
+    },
+    {
+      "path": "mmvad/methods/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "mmvad/methods/e0/__init__.py",
+      "bytes": 553,
+      "sha256": "b3d3517dfc3ff17837e2077e6efaab83332bbfd8ded1a8f19e5e6e7bfae0b7d2"
+    },
+    {
+      "path": "mmvad/methods/e0/calibration.py",
+      "bytes": 1367,
+      "sha256": "e74110717bd6597d090a326c8ff61808b5f5ed6ffa661ef04bd947836674eb5a"
+    },
+    {
+      "path": "mmvad/methods/e0/calibration_fit_e0.py",
+      "bytes": 5787,
+      "sha256": "fc8398dbb5faabcacf17431e5162bc51271dd3720d7064b4789019957c34eaf9"
+    },
+    {
+      "path": "mmvad/methods/e0/predictor.py",
+      "bytes": 6484,
+      "sha256": "d3e07bc1ec248635b01945f459b631666b6587c28f350783ca0a5507aeb5f34e"
+    },
+    {
+      "path": "mmvad/methods/e0/readout.py",
+      "bytes": 2677,
+      "sha256": "7161c1284a4a594533515b19e0f2f85992a54bc93f9dab2379de74e6e5ed7efb"
+    },
+    {
+      "path": "mmvad/methods/e0/runner.py",
+      "bytes": 4381,
+      "sha256": "596e900c85892efeab3aea99c94f333b0186c2852e16618916894764e9d11c64"
+    },
+    {
+      "path": "mmvad/methods/e0/scoring.py",
+      "bytes": 4902,
+      "sha256": "abb6a3b9fce49710245773e4971e08cc1f1ad3751cc23109eaef5917f2d42ba3"
+    },
+    {
+      "path": "mmvad/methods/e0/spatial_holdout.py",
+      "bytes": 9127,
+      "sha256": "ede38e3869c6cf8f720ad436d7f151a8e4d9cb6cfefa7d9ffc46044a107584f9"
+    },
+    {
+      "path": "mmvad/methods/m2f/__init__.py",
+      "bytes": 226,
+      "sha256": "c3a56108b2649d9f1faab102f477974d0a5c8db883cc7d88c36ac4b766c195b6"
+    },
+    {
+      "path": "mmvad/methods/m2f/bank_builder.py",
+      "bytes": 8346,
+      "sha256": "890576311027455990bdecc137969702ae3a22713b32e5f0af36ba5450111714"
+    },
+    {
+      "path": "mmvad/methods/m2g/__init__.py",
+      "bytes": 229,
+      "sha256": "a3e7cac455179491eaf3ebba9e85d06a7186c9a35f58f174ab39d9562ae81875"
+    },
+    {
+      "path": "mmvad/methods/m2g/unified_bank.py",
+      "bytes": 8153,
+      "sha256": "1e15e949a57e13064e270b6cd0a41d4bdafa354a06ab9bf30eb6ea3d9fdf5cf2"
+    },
+    {
+      "path": "mmvad/methods/m2j/__init__.py",
+      "bytes": 245,
+      "sha256": "a1fd743967519c55ec5944516cc3381dd8a9bdf75e5d33d007a098e924326aaa"
+    },
+    {
+      "path": "mmvad/methods/m2j/core_readout.py",
+      "bytes": 1681,
+      "sha256": "ad498aa6e7011798b33708e69ca7122b3430578e5300a5a65ff7474e843b6c82"
+    },
+    {
+      "path": "scmr_ad/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scmr_ad/core.py",
+      "bytes": 8328,
+      "sha256": "5d863651d046ff63f82da7e96087764e1ed9499f5eca8ff90128823000b26e4d"
+    },
+    {
+      "path": "scmr_ad/eyecandies_score_core_v1.py",
+      "bytes": 6935,
+      "sha256": "3c086727bfbac5b8081d89966d65352aa3411bcf557d033642996f8eb3bd5acd"
+    },
+    {
+      "path": "scmr_ad/util.py",
+      "bytes": 1466,
+      "sha256": "4e9f17dffb2c08a3fe7e3f7b9581276894da6dc11d589c10d833969b9fe3b8cb"
+    }
+  ],
+  "source_modified": false,
+  "inference_executed": false
+}

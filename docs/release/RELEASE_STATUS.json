@@ -1,0 +1,104 @@
+{
+  "version": "0.2.0rc7",
+  "distribution": "source",
+  "license": "M3DM Academic Public License",
+  "package_sha256": "54d8869b7e6a3bfb3c26c01f03f700f950fc0ff464bb436e4d8311bcbc3984c7",
+  "eyecandies_pipeline_sha256": "b420c6201da3c690943e841baf8149851db1c83e51114a48d9529244bd2c59d1",
+  "python_delta_from_rc6": {
+    "path": "release/src/scmr_ad_frontend/eyecandies/m3dm_geometry_v1.py",
+    "change": "Attribution and license comments only",
+    "computational_change": false
+  },
+  "resume": "Use the original source version for an existing run.",
+  "recovery_launcher_sha256": "db5e0dd0753fbde677634e14a84901baf54f249639eae8b441797ddc2cf2ca36",
+  "beta_tools_and_run_py": {
+    "run.py": "e9afe682e526b3019aa59381a4689f8928e72cda059a97b8938089ba6b4c6f4e",
+    "release/tools/run_beta_sensitivity.py": "65a7c8a77b429a2807b927fc582b473353abb13a64adca007188fa73aa92bd6f",
+    "release/tools/beta_evaluation.py": "f014bf11cd24a022b52ffd579f2c226ec7d8b42bfa06ec140e85a411a91c3fbe",
+    "release/tools/beta_protocol.py": "7ddea8252514dbd81de9f3ecda452fbf63f43d64209bd339981184dae1b01199",
+    "release/tools/beta_scoring.py": "2559f365dea6d0a1ce1a77eb9690178a33304c801a371553ac34719789b0d43b"
+  },
+  "backbone_pin": "DINOV2_PIN.json",
+  "verification": "VERIFICATION.md",
+  "six_level_protocol": {
+    "dataset": "mvtec3d",
+    "shot": 1,
+    "seed": 42,
+    "sample_seed": 0,
+    "betas": [
+      "0.00",
+      "0.05",
+      "0.10",
+      "0.15",
+      "0.20",
+      "0.24"
+    ],
+    "categories": 10,
+    "distinct_queries": 1197,
+    "paired_predictions": 7182,
+    "protocol": "SCMR_MVTEC3D_224_CFM99_V1",
+    "default_same_capture_max_abs_pp": 0.0,
+    "default_historical_max_abs_pp": 0.0
+  },
+  "benchmark_verification": {
+    "measured_archive_version": "0.2.0rc5",
+    "measured_archive_sha256": "408e54b89102a2d996de2226b645d3c003293c0ee2fddc45a13dc3cd2f432d1d",
+    "full_raw_data_comparisons": {
+      "mvtec3d": {
+        "category_values": 720,
+        "macro_values": 72,
+        "max_abs_difference_pp": 0.0,
+        "max_abs_difference_from_re_evaluation_pp": 0.0,
+        "scores_compared": 14364,
+        "pixel_maps_compared": 14364,
+        "max_score_difference": 0.0,
+        "max_array_difference": 0.0
+      },
+      "eyecandies": {
+        "category_values": 720,
+        "macro_values": 72,
+        "max_abs_difference_pp": 0.0,
+        "max_abs_difference_from_re_evaluation_pp": 0.0,
+        "scores_compared": 6000,
+        "pixel_maps_compared": 6000,
+        "max_score_difference": 0.0,
+        "max_array_difference": 0.0
+      },
+      "beta6": {
+        "category_values": 360,
+        "macro_values": 36,
+        "max_abs_difference_pp": 0.0,
+        "max_abs_difference_from_re_evaluation_pp": 0.0,
+        "scores_compared": 14364,
+        "pixel_maps_compared": 7182,
+        "max_score_difference": 0.0,
+        "max_array_difference": 0.0
+      }
+    },
+    "online": {
+      "paper": {
+        "timed": 10773,
+        "cases": 30,
+        "max_cir_error": 0.0,
+        "max_umr_error": 0.0,
+        "different_pixels": 0
+      },
+      "zip": {
+        "timed": 10773,
+        "cases": 30,
+        "max_cir_error": 0.0,
+        "max_umr_error": 0.0,
+        "different_pixels": 0
+      }
+    },
+    "backbone_source": "DINOV2_PIN.json",
+    "separately_installed_example": {
+      "category": "bagel",
+      "shot": 1,
+      "offline_images": 110,
+      "online_calls": 330
+    },
+    "measured_package_sha256": "954d619f9697e8df429de5ff905c1d5562895147af60b5baccccb0e3cb27154b",
+    "measured_eyecandies_sha256": "2fd60aee888eb77fa1921420e672c783e093fd6d9b5aa3f49c800e440339cf93"
+  }
+}

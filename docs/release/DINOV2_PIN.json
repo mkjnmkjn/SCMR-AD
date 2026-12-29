@@ -1,0 +1,53 @@
+{
+  "repository": "https://github.com/facebookresearch/dinov2",
+  "recommended_upstream_commit": "cd6f305e9289bcf9ea98b53feb54e650cd87516f",
+  "source_files": [
+    {
+      "path": "hubconf.py",
+      "sha256": "e32569c4167116247796c0e58f470c826eca4e21e9fb90c569ce22a8845fc8fb",
+      "git_blob_sha1": "53c376042d27cbfb3b3032a0c3f1769e50215e46",
+      "url": "https://github.com/facebookresearch/dinov2/blob/cd6f305e9289bcf9ea98b53feb54e650cd87516f/hubconf.py"
+    },
+    {
+      "path": "dinov2/models/vision_transformer.py",
+      "sha256": "7799a260f2d7d0fe197331d08502fb8c542f9b7424723650f6a39b64fa2639ea",
+      "git_blob_sha1": "34694244ae4e6467a4aa315180a89b323336bf0b",
+      "url": "https://github.com/facebookresearch/dinov2/blob/cd6f305e9289bcf9ea98b53feb54e650cd87516f/dinov2/models/vision_transformer.py"
+    },
+    {
+      "path": "dinov2/hub/backbones.py",
+      "sha256": "11c3b7e3da2a843ba5953191e8fc2027b37490313dfb315c0d4ad1a0ea31d27d",
+      "git_blob_sha1": "53fe83719d5107eb77a8f25ef1814c3d73446002",
+      "url": "https://github.com/facebookresearch/dinov2/blob/cd6f305e9289bcf9ea98b53feb54e650cd87516f/dinov2/hub/backbones.py"
+    },
+    {
+      "path": "dinov2/hub/utils.py",
+      "sha256": "c0533919016531b320bf9aef7cd7001249bc8ef8957cdb29246c15b67d5abdf8",
+      "git_blob_sha1": "9c6641404093652d5a2f19b4cf283d976ec39e64",
+      "url": "https://github.com/facebookresearch/dinov2/blob/cd6f305e9289bcf9ea98b53feb54e650cd87516f/dinov2/hub/utils.py"
+    }
+  ],
+  "checkpoint_url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitb14/dinov2_vitb14_pretrain.pth",
+  "required_checkpoint_sha256": "0b8b82f85de91b424aded121c7e1dcc2b7bc6d0adeea651bf73a13307fad8c73",
+  "checkpoint_download_reverified_this_review": false,
+  "full_historical_tree_identity_established": false,
+  "new_gpu_inference_performed": true,
+  "prior_revision_verification": "GitHub API file bytes, SHA256; all four existing runtime-checked files match",
+  "previously_checked_upstream_commit": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+  "previously_checked_matching_runtime_files": 1,
+  "verified_local_checkpoint": true,
+  "runtime_source_verification": "The full benchmark cache matched all four required Python files and the required checkpoint.",
+  "complete_local_revision_known": false,
+  "full_run_comparison_to_pin": {
+    "python_files": 156,
+    "all_python_contents_match": true,
+    "tracked_files": 201,
+    "matching_files": 200,
+    "changed_paths": [
+      "docs/README_CHANNEL_ADAPTIVE_DINO.md"
+    ]
+  },
+  "other_revision_with_identical_file_contents": "cf3c71a7244d92c2c7da54f6efc89588daaf6f34",
+  "local_git_revision_proven": false,
+  "separate_example_with_verified_pin": true
+}

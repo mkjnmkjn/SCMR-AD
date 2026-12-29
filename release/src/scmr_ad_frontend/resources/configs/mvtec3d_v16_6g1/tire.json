@@ -1,0 +1,86 @@
+{
+  "category": "tire",
+  "display_name": "tire",
+  "structure_type": "MULTIPART_SINGLE",
+  "part_count": 4,
+  "max_parts": 4,
+  "part_spatial_weight": 0.4,
+  "min_area_ratio": 0.002,
+  "min_part_area_ratio": 0.003,
+  "max_foreground_ratio": 0.98,
+  "max_coarse_masks": 10,
+  "sam": {
+    "points_per_side": 32,
+    "pred_iou_thresh": 0.88,
+    "stability_score_thresh": 0.92,
+    "crop_n_layers": 1,
+    "min_mask_region_area": 256
+  },
+  "foreground_selection": {
+    "candidate_ratio_min": 0.02,
+    "candidate_ratio_max": 0.85,
+    "valid_ratio_min": 0.02,
+    "valid_ratio_max": 0.85,
+    "max_patch_fraction": 0.9,
+    "min_foreground_patches": 4,
+    "target_area_ratio": 0.3,
+    "area_sigma": 1.1,
+    "border_band_fraction": 0.03,
+    "weight_pred_iou": 1.0,
+    "weight_stability": 0.8,
+    "weight_center": 0.9,
+    "weight_compactness": 0.25,
+    "weight_bbox_fill": 0.2,
+    "weight_area": 0.55,
+    "penalty_edge_band": 1.6,
+    "penalty_border_sides": 0.45
+  },
+  "rgb_foreground_fallback": {
+    "border_fraction": 0.08,
+    "kernel_size": 5
+  },
+  "merge_grounded_masks": false,
+  "part_keep_largest_component": false,
+  "foreground_safety_note": "sam_cluster selects one scored object mask; disjoint automatic masks are never unioned",
+  "prompt_policy": "generic_no_test_defect_taxonomy",
+  "full10_config_policy": "shared_numeric_policy_for_unseen_categories_no_test_tuning",
+  "grounding": {
+    "text_prompt": "tire . tyre . rubber tire . wheel tire .",
+    "background_prompt": "",
+    "box_threshold": 0.22,
+    "text_threshold": 0.2
+  },
+  "normal_prompts": [
+    "a photo of a normal tire",
+    "an intact rubber tire",
+    "a clean tire surface",
+    "a flawless tire"
+  ],
+  "anomaly_prompts": [
+    "a photo of a defective tire",
+    "a photo of a damaged tire",
+    "a photo of an abnormal tire",
+    "a photo of an irregular tire surface"
+  ],
+  "depth_part_scheme": "cluster",
+  "geometry": {
+    "plane_distance_threshold": 0.005,
+    "border_ratio": 0.06,
+    "trim_sigma": 3.5,
+    "fit_iterations": 3,
+    "max_plane_points": 40000,
+    "morphology_kernel": 3,
+    "close_iterations": 2,
+    "open_iterations": 1,
+    "min_component_ratio": 0.002,
+    "min_valid_ratio": 0.25,
+    "min_plane_inlier_ratio": 0.5,
+    "min_foreground_ratio": 0.005,
+    "max_foreground_ratio": 0.85,
+    "min_largest_component_fraction": 0.7,
+    "patch_min_valid_ratio": 0.2,
+    "patch_min_foreground_ratio": 0.05,
+    "representation_seed": 42
+  },
+  "v16_6g31_full10_note": "Unseen-category configuration added for the fixed full-10 generalization run. All six added categories share one numerical policy; no test anomaly labels or test AUROC were used."
+}

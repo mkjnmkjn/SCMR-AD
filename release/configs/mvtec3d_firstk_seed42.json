@@ -1,0 +1,67 @@
+{
+  "dataset": "mvtec3d",
+  "categories": [
+    "bagel",
+    "cable_gland",
+    "carrot",
+    "cookie",
+    "dowel",
+    "foam",
+    "peach",
+    "potato",
+    "rope",
+    "tire"
+  ],
+  "shots": [
+    1,
+    2,
+    4
+  ],
+  "seed_namespace": 42,
+  "support_selection": "First-K 000.png ... K-1; fit per K, not slice a K=5 bundle",
+  "support_rotations": [
+    0,
+    90,
+    180,
+    270
+  ],
+  "backbone": {
+    "name": "dinov2_vitb14",
+    "layer_offset": 4,
+    "one_based_block": 9,
+    "rgb_input_size": 448,
+    "rgb_grid": 32,
+    "geometry_input_size": 560,
+    "geometry_native_grid": 40,
+    "paired_grid": 32,
+    "rgb_dim": 768,
+    "geometry_dim": 1536,
+    "sam": false
+  },
+  "scoring": {
+    "e0_k": 5,
+    "e0_temperature": 0.05,
+    "e0_chunk": 32,
+    "spatial_folds": 4,
+    "g20_chunk": 48,
+    "boundary_fraction": 0.2,
+    "bank_sample_seed": 0,
+    "fusion": "equal",
+    "background_sentinel": -0.02
+  },
+  "evaluation": {
+    "protocol": "OFFICIAL_NATIVE_GT_GT0",
+    "resize": "torch float32 bilinear; align_corners=False; original GT height/width",
+    "image_auc": "method image score, reported separately from official map maximum",
+    "pixel_auc": "all native pixels; GT > 0",
+    "aupro_limits": [
+      0.3,
+      0.1,
+      0.05,
+      0.01
+    ],
+    "official_archive_sha256": "e954d5c46cbee537d0704b67a3efc301d3931238483597dbb328b238e967a990"
+  },
+  "schema": "SCMR_AD_VALIDATED_PROTOCOL_V1",
+  "configuration_role": "Protocol declaration; numerical hyperparameters remain fixed by the validated implementation."
+}

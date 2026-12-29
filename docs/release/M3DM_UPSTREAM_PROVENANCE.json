@@ -1,0 +1,13 @@
+{
+  "commit": "bd8151a4563ee7445bdc32d01b2a3b384e4d54f5",
+  "source_blob_sha1": "c06e12ea4f1bffb9f40ad18dc6f62bd122e0d7c2",
+  "license_sha256": "ecb4146e47ef28be11857dda1c3a811a809525e74b165d77c774cf1eaae17abf",
+  "source_url": "https://github.com/TencentYoutuResearch/AnomalyDetection-M3DM/blob/bd8151a4563ee7445bdc32d01b2a3b384e4d54f5/utils/preprocess_eyecandies.py",
+  "license_url": "https://github.com/TencentYoutuResearch/AnomalyDetection-M3DM/blob/bd8151a4563ee7445bdc32d01b2a3b384e4d54f5/License_M3DM.txt",
+  "adapted_file": "release/src/scmr_ad_frontend/eyecandies/m3dm_geometry_v1.py",
+  "recorded_adaptation_date": "2026-11-29",
+  "notice_added": "2026-12-29",
+  "changes": "Vectorized depth projection and conveyor background removal for Eyecandies.",
+  "license": "M3DM Academic Public License",
+  "file_sha256": "f7ba4b74c66a3b49d2fa4f7444283fbc8e8d43ad777e22ea0e55c14f0decd02f"
+}
